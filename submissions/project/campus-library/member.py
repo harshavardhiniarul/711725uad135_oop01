@@ -21,3 +21,5 @@ class Member:
 
     def can_borrow(self):
         return len(self._books) < self.max_books
+    def record(self, item):
+        self._books.append(item)
